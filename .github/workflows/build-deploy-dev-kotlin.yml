@@ -92,7 +92,7 @@ jobs:
         env:
           READER_TOKEN: ${{ secrets.READER_TOKEN }}
       - name: Pre-deploy
-        uses: navikt/mime-deploy/actions/kotlin/pre-deploy@e78597da698c5b1a16f50ad9770aba8dd40cc6b2
+        uses: navikt/mime-deploy/actions/kotlin/pre-deploy@5ba401eee1735f286f721e7c9ab7c65d9bb41af2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TEAM: ${{ env.TEAM }}
