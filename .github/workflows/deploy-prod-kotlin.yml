@@ -38,6 +38,6 @@ jobs:
           RESOURCE: ${{ inputs.NAIS_RESOURCE }}
           VARS: ${{ inputs.NAIS_VARS }}
       - name: post-production
-        uses: navikt/mime-deploy/actions/kotlin/post-production@213e3caab153d9cdce85d6d1bfef9844e4bd93a7
+        uses: navikt/mime-deploy/actions/kotlin/post-production@5ba401eee1735f286f721e7c9ab7c65d9bb41af2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
