@@ -133,7 +133,7 @@ jobs:
           VARS: ${{ inputs.NAIS_VARS }}
           IMAGE: ${{ needs.build.outputs.image }}
       - name: Post-deploy
-        uses: navikt/mime-deploy/actions/kotlin/post-deploy@fcb0afee9a97138ca13f4d4e6c01186da6999b93
+        uses: navikt/mime-deploy/actions/kotlin/post-deploy@5ba401eee1735f286f721e7c9ab7c65d9bb41af2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION_TAG: ${{ needs.build.outputs.version-tag }}
